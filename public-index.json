@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T16:20:56.336026+00:00",
+  "updated": "2026-12-17T11:57:03.745538+00:00",
   "article_count": 892,
   "journals_tracked": [
     "N Engl J Med",
@@ -31816,7 +31816,7 @@
     }
   ],
   "regulatory_status": {
-    "checked_at": "2026-12-16T16:19:19+00:00",
+    "checked_at": "2026-12-17T11:55:33+00:00",
     "sources": {
       "fda": {
         "name": "Drugs@FDA (openFDA)",
@@ -31824,7 +31824,7 @@
       },
       "ema": {
         "name": "EMA, centralt godkända läkemedel",
-        "data_date": "2026-12-16"
+        "data_date": "2026-12-17"
       }
     },
     "substances": {
@@ -33598,7 +33598,7 @@
   },
   "trials": {
     "source": "ClinicalTrials.gov",
-    "checked_at": "2026-12-16T16:20:56.331992+00:00",
+    "checked_at": "2026-12-17T11:57:03.738573+00:00",
     "studies": {
       "NCT00322348": {
         "nct": "NCT00322348",
