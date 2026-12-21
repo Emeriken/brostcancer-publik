@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T11:09:54.154350+00:00",
-  "article_count": 892,
+  "updated": "2026-12-21T15:48:07.215713+00:00",
+  "article_count": 914,
   "journals_tracked": [
     "N Engl J Med",
     "Lancet",
@@ -47,6 +47,667 @@
     "Övrigt"
   ],
   "articles": [
+    {
+      "pmid": "43219251",
+      "title": "Sexual health in partnered and unpartnered women after breast cancer: Report from a joint analysis of two international, multisite, prospective, cohorts of young breast cancer survivors.",
+      "journal": "Cancer",
+      "pub_date": "2026 Dec 15",
+      "authors": [
+        "Bober SL",
+        "Pagan E",
+        "Ruggeri M",
+        "Gelber SI",
+        "Bagnardi V",
+        "Ruddy KJ"
+      ],
+      "author_count": 10,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219251/",
+      "doi": "10.1002/cncr.70683",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Övrigt",
+      "why_relevant": "Prospektiv analys av två internationella kohorter (n=1342) som belyser sexuell hälsa hos unga bröstcanceröverlevare med och utan partner, ett viktigt survivorship-område utan direkt påverkan på behandlingsval.",
+      "deep_analysis": null,
+      "scored_at": "2026-12-21",
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43218051",
+      "title": "Real-world outcomes of cyclin-dependent kinase 4/6 inhibitors in endocrine receptor-positive and HER2-negative metastatic breast cancer.",
+      "journal": "J Natl Cancer Inst",
+      "pub_date": "2026 Dec 21",
+      "authors": [
+        "Jia C",
+        "Carter B",
+        "Anderson KK",
+        "Climans SA",
+        "Giffoni DMMM",
+        "Hezam A"
+      ],
+      "author_count": 8,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43218051/",
+      "doi": "10.1093/jnci/djag451",
+      "mesh_terms": [],
+      "relevance_score": 4,
+      "category": "Endokrin behandling",
+      "why_relevant": "Stor populationsbaserad real-world-studie (>5 500 patienter) som jämför ribociclib och palbociclib vid ER+/HER2- metastaserad bröstcancer och visar en måttlig överlevnadsfördel för ribociclib, vilket är värdefullt eftersom direkta jämförande randomiserade studier saknas, men observationell design och retrospektiv data begränsar tyngden.",
+      "deep_analysis": null,
+      "scored_at": "2026-12-21",
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43216500",
+      "title": "Expert recommendations on treatment sequencing strategies for hormone receptor-positive, human epidermal growth factor receptor 2-negative metastatic breast cancer for non-European and non-US regions.",
+      "journal": "Breast",
+      "pub_date": "2026 Dec 16",
+      "authors": [
+        "Barrios CH",
+        "Abdelaziz AH",
+        "Lin CH",
+        "Lim E",
+        "Petracci FE",
+        "Cabrera-Galeana PA"
+      ],
+      "author_count": 11,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216500/",
+      "doi": "10.1016/j.breast.2026.104983",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Endokrin behandling",
+      "why_relevant": "Expertpanelens rekommendationer om sekvensering av behandling vid HR+/HER2-negativ metastaserad bröstcancer (CDK4/6-hämmare, SERD, PI3K/AKT-hämmare, ADC) är kliniskt användbara, men bygger på expertkonsensus snarare än nya studiedata och är riktade mot regioner utanför Europa och USA, i en tidskrift med lägre nivå.",
+      "deep_analysis": null,
+      "scored_at": "2026-12-21",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "pmid": "43216499",
+      "title": "Pathologic predictors of axillary metastasis in cT1N0 breast cancer: Identifying candidates for partial breast irradiation without sentinel lymph node biopsy.",
+      "journal": "Breast",
+      "pub_date": "2026 Dec 16",
+      "authors": [
+        "Lim HS",
+        "Baek JY",
+        "Lee TH",
+        "Park W",
+        "Park WK",
+        "Ryu JM"
+      ],
+      "author_count": 14,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216499/",
+      "doi": "10.1016/j.breast.2026.104982",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Strålbehandling",
+      "why_relevant": "Stor retrospektiv studie (n=5097) som identifierar LVI och tumörstorlek som prediktorer för axillär metastasering och definierar en lågriskgrupp (<5 % ALNM) där partiell bröstbestrålning utan SLNB kan övervägas, men studien är retrospektiv, publicerad i en nivå 1-tidskrift och kräver prospektiv validering.",
+      "deep_analysis": null,
+      "scored_at": "2026-12-21",
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43216498",
+      "title": "Alternative dosing regimens for trastuzumab emtansine and trastuzumab deruxtecan: a model-informed cost-saving approach.",
+      "journal": "Breast",
+      "pub_date": "2026 Dec 18",
+      "authors": [
+        "Tan AJ",
+        "Zwaveling J",
+        "Kroep JR",
+        "Roncato R",
+        "Tjan-Heijnen V",
+        "Croes S"
+      ],
+      "author_count": 16,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216498/",
+      "doi": "10.1016/j.breast.2026.104984",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Cytotoxisk behandling",
+      "why_relevant": "Farmakokinetisk simuleringsstudie (ingen klinisk effektdata) som föreslår viktbaserade doseringsregimer för T-DM1 och T-DXd med likvärdig exponering och 14-16 % lägre läkemedelskostnad och spill, vilket är praktiskt relevant men publicerad i en tidskrift med lägre impact (nivå 1).",
+      "deep_analysis": null,
+      "scored_at": "2026-12-21",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "regulatory_substances": [
+        "trastuzumab emtansine",
+        "trastuzumab deruxtecan"
+      ]
+    },
+    {
+      "pmid": "43207032",
+      "title": "The platelet-neutrophil metastatic circuit in breast cancer: from pulmonary pre-metastatic niche formation to hydrogel-guided therapeutic intervention.",
+      "journal": "Breast Cancer Res",
+      "pub_date": "2026 Sep 28",
+      "authors": [
+        "Heydari F",
+        "Fahmi S",
+        "Hamblin MR",
+        "Naghinezhad J"
+      ],
+      "author_count": 4,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207032/",
+      "doi": "10.1186/s13058-026-02399-1",
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Breast Neoplasms*",
+        "Blood Platelets*",
+        "Neutrophils*",
+        "Lung Neoplasms*",
+        "Neoplastic Cells, Circulating",
+        "Tumor Microenvironment",
+        "Animals",
+        "Extracellular Traps",
+        "Hydrogels"
+      ],
+      "relevance_score": 2,
+      "category": "Preklinisk/translationell",
+      "why_relevant": "Översiktsartikel om trombocyt-neutrofil-axelns roll vid lungmetastasering och hydrogelbaserade behandlingsstrategier, där evidensen till största delen är preklinisk och ännu saknar klinisk implementering, vilket ger begränsad direkt klinisk relevans.",
+      "deep_analysis": null,
+      "scored_at": "2026-12-21",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    {
+      "pmid": "43207028",
+      "title": "MDM2 inhibition restores p53 function to overcome dual endocrine and CDK4/6 inhibitor resistance in ER+ breast cancer.",
+      "journal": "Breast Cancer Res",
+      "pub_date": "2026 Aug 28",
+      "authors": [
+        "Eshraghi L",
+        "Zhou FH",
+        "Alexandrou S",
+        "Lee CJ",
+        "Miu CL",
+        "Yong A"
+      ],
+      "author_count": 16,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207028/",
+      "doi": "10.1186/s13058-026-02358-w",
+      "mesh_terms": [
+        "Humans",
+        "Proto-Oncogene Proteins c-mdm2*",
+        "Female",
+        "Breast Neoplasms*",
+        "Drug Resistance, Neoplasm*",
+        "Tumor Suppressor Protein p53*",
+        "Animals",
+        "Cyclin-Dependent Kinase 4",
+        "Cyclin-Dependent Kinase 6",
+        "Receptors, Estrogen",
+        "Fulvestrant",
+        "Mice",
+        "Protein Kinase Inhibitors",
+        "Xenograft Model Antitumor Assays",
+        "Piperazines",
+        "MCF-7 Cells",
+        "Pyridines",
+        "Cell Line, Tumor",
+        "Cell Proliferation",
+        "Apoptosis",
+        "Pyrrolidines",
+        "Isoquinolines"
+      ],
+      "relevance_score": 3,
+      "category": "Preklinisk/translationell",
+      "why_relevant": "",
+      "deep_analysis": null,
+      "scored_at": "2026-12-21",
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43206394",
+      "title": "Spatial structures of tumor and immune cells shape outcomes in ER⁺HER2⁻ and triple-negative breast cancer.",
+      "journal": "NPJ Breast Cancer",
+      "pub_date": "2026 Sep 08",
+      "authors": [
+        "Nederlof I",
+        "Hajizadeh S",
+        "Harkes R",
+        "Barbosa BA",
+        "de Maaker M",
+        "Hofland I"
+      ],
+      "author_count": 25,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206394/",
+      "doi": "10.1038/s41523-026-01028-6",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Preklinisk/translationell",
+      "why_relevant": "Stor kohortstudie (n=1 037, Young Boost Trial) med AI-baserad spatial H&E-profilering som visar subtypspecifik prognostisk betydelse av sTILs och vävnadsarkitektur, men det är prognostisk biomarkörforskning utan direkt klinisk implementering och i en tidskrift på nivå 1.",
+      "deep_analysis": null,
+      "scored_at": "2026-12-21",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "trial_ids": [
+        "NCT00212121"
+      ],
+      "trial_source": "pubmed"
+    },
+    {
+      "pmid": "43205440",
+      "title": "Omitting chemotherapy in pN2-3 breast cancer: a question registries cannot answer.",
+      "journal": "J Natl Cancer Inst",
+      "pub_date": "2026 Dec 17",
+      "authors": [
+        "Bianchini G",
+        "Viale G",
+        "Licata L"
+      ],
+      "author_count": 3,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205440/",
+      "doi": "10.1093/jnci/djag446",
+      "mesh_terms": [],
+      "relevance_score": 2,
+      "category": "Cytotoxisk behandling",
+      "why_relevant": "Kort kommentar utan abstract om huruvida kemoterapi kan utelämnas vid pN2-3 bröstcancer och registerstudiers begränsningar; ämnet är kliniskt relevant men som kommentar saknas nya primärdata.",
+      "deep_analysis": null,
+      "scored_at": "2026-12-21",
+      "publication_types": [
+        "Editorial",
+        "Comment"
+      ]
+    },
+    {
+      "pmid": "43198583",
+      "title": "Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial.",
+      "journal": "Lancet",
+      "pub_date": "2026 Dec 16",
+      "authors": [],
+      "author_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198583/",
+      "doi": "10.1016/S0140-6736(26)02249-X",
+      "mesh_terms": [],
+      "relevance_score": 1,
+      "category": "Övrigt",
+      "why_relevant": "Studien gäller oseltamivir hos intensivvårdspatienter med influensa och har ingen koppling till bröstcancer (Breast Cancer Research Foundation nämns endast som finansiär), så den är marginellt relevant trots hög tidskriftsnivå.",
+      "deep_analysis": null,
+      "scored_at": "2026-12-21",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "regulatory_substances": [
+        "oseltamivir"
+      ],
+      "trial_ids": [
+        "NCT02735707"
+      ],
+      "trial_source": "pubmed"
+    },
+    {
+      "pmid": "43198143",
+      "title": "Effects of physical activity and obesity on survival of breast cancer patients: 10-year follow-up results of the randomized BREX (Breast Cancer and Exercise) study.",
+      "journal": "Eur J Cancer",
+      "pub_date": "2026 Dec 06",
+      "authors": [
+        "Vehmanen LK",
+        "Kellokumpu-Lehtinen PI",
+        "Huovinen RL",
+        "Penttinen HM",
+        "Sievänen HT",
+        "Nikander RP"
+      ],
+      "author_count": 9,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198143/",
+      "doi": "10.1016/j.ejca.2026.118223",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Övrigt",
+      "why_relevant": "Randomiserad studie med 10-års uppföljning som visar att hög fysisk aktivitet är kopplad till lägre recidivrisk, men effekten uteblev hos överviktiga; relevant för överlevnad och livsstil men med begränsat bevis eftersom interventionen i sig inte gav skillnad i överlevnad, och ämnet ryms inte i någon av de specifika behandlingskategorierna.",
+      "deep_analysis": null,
+      "scored_at": "2026-12-21",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "trial_ids": [
+        "NCT00639210"
+      ],
+      "trial_source": "pubmed"
+    },
+    {
+      "pmid": "43197055",
+      "title": "Retraction Note: miR-218 targets survivin and regulates resistance to chemotherapeutics in breast cancer.",
+      "journal": "Breast Cancer Res Treat",
+      "pub_date": "2026 Dec 16",
+      "authors": [
+        "Hu Y",
+        "Xu K",
+        "Yagüe E"
+      ],
+      "author_count": 3,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197055/",
+      "doi": "10.1007/s10549-026-08152-8",
+      "mesh_terms": [],
+      "relevance_score": 1,
+      "category": "Preklinisk/translationell",
+      "why_relevant": "Detta är en tillbakadragningsnotis (retraction note) för en preklinisk studie om miR-218, survivin och kemoresistens, utan egna data eller klinisk betydelse, och publicerad i en tidskrift på nivå 1.",
+      "deep_analysis": null,
+      "scored_at": "2026-12-21",
+      "publication_types": [
+        "Journal Article",
+        "Retraction Notice"
+      ]
+    },
+    {
+      "pmid": "43196823",
+      "title": "Neoadjuvant famitinib plus immunotherapy with either trastuzumab rezetecan or chemotherapy in triple negative breast cancer: efficacy and safety results from the FASCINATE‑N platform trial.",
+      "journal": "Clin Cancer Res",
+      "pub_date": "2026 Dec 16",
+      "authors": [
+        "Yu TJ",
+        "Wang RQ",
+        "Chen L",
+        "Liu GY",
+        "Wu J",
+        "Hou YF"
+      ],
+      "author_count": 13,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196823/",
+      "doi": "10.1158/1078-0432.CCR-26-1913",
+      "mesh_terms": [],
+      "relevance_score": 4,
+      "category": "Cytotoxisk behandling",
+      "why_relevant": "Fas II-paraplystudie i Clin Cancer Res (nivå 3) av neoadjuvant TNBC-behandling som jämför kemo-immunterapi med och utan famitinib samt en ADC-baserad trippel med trastuzumab rezetecan, med höga pCR-andelar (57–66 %), biomarkörsfynd (CD8-låg/hög, HER2 2+) och färre grad ≥3-biverkningar med ADC-regimen, men ickerandomiserad och med små armar.",
+      "deep_analysis": null,
+      "scored_at": "2026-12-21",
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43196350",
+      "title": "LAD radiation dose better predicts cardiac risk in breast cancer.",
+      "journal": "CA Cancer J Clin",
+      "pub_date": "2026",
+      "authors": [
+        "Printz C"
+      ],
+      "author_count": 1,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196350/",
+      "doi": "10.3322/caac.70122",
+      "mesh_terms": [],
+      "relevance_score": 2,
+      "category": "Strålbehandling",
+      "why_relevant": "Titeln antyder att stråldosen mot LAD är en bättre prediktor för hjärtrisk än medeldos mot hjärtat vid bröstcancer, vilket är relevant för strålplanering, men utan abstract och sannolikt en kort kommentar bedöms genomslaget som begränsat trots tidskriftens höga nivå.",
+      "deep_analysis": null,
+      "scored_at": "2026-12-21",
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43194141",
+      "title": "Neutrophil-mediated NK cell dysfunction via Eomes and T-bet suppression promotes breast cancer liver metastasis.",
+      "journal": "Breast Cancer Res",
+      "pub_date": "2026 Sep 24",
+      "authors": [
+        "Shen Y",
+        "Hsu BE",
+        "Solymoss E",
+        "Feng CH",
+        "Tabariès S",
+        "Annis MG"
+      ],
+      "author_count": 13,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194141/",
+      "doi": "10.1186/s13058-026-02379-5",
+      "mesh_terms": [
+        "Killer Cells, Natural*",
+        "Animals",
+        "Female",
+        "T-Box Domain Proteins*",
+        "Neutrophils*",
+        "Liver Neoplasms*",
+        "Mice",
+        "T-bet Transcription Factor",
+        "Humans",
+        "Cell Line, Tumor",
+        "Coculture Techniques",
+        "Disease Models, Animal",
+        "Cytotoxicity, Immunologic",
+        "Breast Neoplasms*",
+        "Triple Negative Breast Neoplasms*"
+      ],
+      "relevance_score": 3,
+      "category": "Preklinisk/translationell",
+      "why_relevant": "Musmodellstudie i en högt rankad tidskrift som visar att neutrofiler hämmar NK-cellers funktion via nedreglerad Eomes och T-bet vid levermetastaser av trippelnegativ bröstcancer, vilket ger intressant mekanistisk insikt men saknar klinisk implementering ännu.",
+      "deep_analysis": null,
+      "scored_at": "2026-12-21",
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43194137",
+      "title": "Trop-2 overexpression as a prognostic marker in early triple-negative breast cancer: results from the GEICAM_CIBOMA trial.",
+      "journal": "Breast Cancer Res",
+      "pub_date": "2026 Aug 28",
+      "authors": [
+        "Rojo F",
+        "Lopez-Tarruella S",
+        "Bermejo B",
+        "Torrecillas L",
+        "Ruiz-Borrego M",
+        "Bines J"
+      ],
+      "author_count": 30,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194137/",
+      "doi": "10.1186/s13058-026-02369-7",
+      "mesh_terms": [
+        "Humans",
+        "Triple Negative Breast Neoplasms*",
+        "Female",
+        "Antigens, Neoplasm*",
+        "Prognosis",
+        "Biomarkers, Tumor*",
+        "Cell Adhesion Molecules*",
+        "Middle Aged",
+        "Neoplasm Staging",
+        "Adult",
+        "Immunohistochemistry"
+      ],
+      "relevance_score": 3,
+      "category": "Preklinisk/translationell",
+      "why_relevant": "Biomarkörstudie (Trop-2 som oberoende prognostisk faktor vid tidig trippelnegativ bröstcancer) i en liten substudie med 70 patienter från en fas III-studie; intressant med tanke på Trop-2-riktade ADC:er men begränsad av liten kohort och behov av validering.",
+      "deep_analysis": null,
+      "scored_at": "2026-12-21",
+      "publication_types": [
+        "Journal Article",
+        "Clinical Trial, Phase III"
+      ],
+      "trial_ids": [
+        "NCT00130533"
+      ],
+      "trial_source": "pubmed"
+    },
+    {
+      "pmid": "43194134",
+      "title": "Matrix-producing metaplastic carcinoma of the breast: clinicopathologic, germline, and genomic characterization of a distinct metaplastic carcinoma subtype.",
+      "journal": "Breast Cancer Res",
+      "pub_date": "2026 Sep 25",
+      "authors": [
+        "Mack T",
+        "Momeni-Boroujeni A",
+        "Kiernan R",
+        "Terraf P",
+        "Grabenstetter A",
+        "Ross DS"
+      ],
+      "author_count": 11,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194134/",
+      "doi": "10.1186/s13058-026-02396-4",
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Middle Aged",
+        "Germ-Line Mutation*",
+        "Aged",
+        "Adult",
+        "Genomics",
+        "Breast Neoplasms*",
+        "Retrospective Studies",
+        "Metaplasia",
+        "Carcinoma",
+        "Biomarkers, Tumor",
+        "Triple Negative Breast Neoplasms"
+      ],
+      "relevance_score": 3,
+      "category": "Ärftlighet",
+      "why_relevant": "Retrospektiv enkätrumscentrumstudie av den sällsynta subtypen matrix-producerande metaplastisk cancer med tydligt fokus på ärftlighet (germline-varianter i 32 %, främst BRCA1/2 och andra HRD-gener) och genomisk karakterisering, vilket är värt att läsa men är en liten retrospektiv serie från ett enda centrum utan praxisförändrande konsekvenser.",
+      "deep_analysis": null,
+      "scored_at": "2026-12-21",
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43193535",
+      "title": "Benmelstobart plus antiangiogenic therapy vs chemotherapy for metastatic triple-negative breast cancer: phase III trial.",
+      "journal": "NPJ Breast Cancer",
+      "pub_date": "2026 Sep 04",
+      "authors": [
+        "Wang J",
+        "Oyang Q",
+        "Wang Z",
+        "Zhang Q",
+        "Ren Y",
+        "Zhong J"
+      ],
+      "author_count": 24,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193535/",
+      "doi": "10.1038/s41523-026-01045-5",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Cytotoxisk behandling",
+      "why_relevant": "Fas III-studie av PD-L1-hämmare plus anlotinib mot nab-paklitaxel vid metastaserad TNBC är kliniskt relevant, men den avbröts i förtid (147 av 322 patienter) och primärt PFS-mål nåddes inte, så fynden är endast explorativa och ger ingen praxisförändring.",
+      "deep_analysis": null,
+      "scored_at": "2026-12-21",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "trial_ids": [
+        "NCT04405505"
+      ],
+      "trial_source": "pubmed"
+    },
+    {
+      "pmid": "43193268",
+      "title": "Corrigendum to \"Latin American consensus on the medical oncologic management of early-stage HR+/HER2- breast cancer: Addressing regional disparities in Spanish-speaking countries\" [The Breast 89 (2026) 104865].",
+      "journal": "Breast",
+      "pub_date": "2026 Dec 16",
+      "authors": [
+        "Landaverde DU",
+        "Petracci F",
+        "Grano de Oro A",
+        "Bravo Garzón MA",
+        "Estévez M",
+        "Arce-Salinas C"
+      ],
+      "author_count": 24,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193268/",
+      "doi": "10.1016/j.breast.2026.104981",
+      "mesh_terms": [],
+      "relevance_score": 1,
+      "category": "Övrigt",
+      "why_relevant": "Detta är endast en rättelse (corrigendum) utan eget abstract eller nya data, så den har marginellt värde i sig, även om den ursprungliga konsensusartikeln om tidig HR+/HER2- bröstcancer i Latinamerika kan vara av visst regionalt intresse.",
+      "deep_analysis": null,
+      "scored_at": "2026-12-21",
+      "publication_types": [
+        "Published Erratum"
+      ]
+    },
+    {
+      "pmid": "43192545",
+      "title": "Antigen-presenting astrocytes modulate anti-tumor immunity in brain metastasis.",
+      "journal": "Cancer Cell",
+      "pub_date": "2026 Dec 15",
+      "authors": [
+        "Zait Y",
+        "Pilger LM",
+        "Monteran L",
+        "Mittwali S",
+        "Ershaid N",
+        "Hareli K"
+      ],
+      "author_count": 25,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192545/",
+      "doi": "10.1016/j.ccell.2026.11.007",
+      "mesh_terms": [],
+      "relevance_score": 4,
+      "category": "Preklinisk/translationell",
+      "why_relevant": "Banbrytande translationell studie i Cancer Cell som identifierar antigenpresenterande astrocyter som reglerar anti-tumöral T-cellsimmunitet vid hjärnmetastaser (bl.a. från bröstcancer) och pekar ut nya immunterapeutiska angreppspunkter, men bygger främst på musmodeller och är inte bröstcancerspecifik.",
+      "deep_analysis": null,
+      "scored_at": "2026-12-21",
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43191931",
+      "title": "Rethinking Clinical Trials (REaCT)-Hold Bone-Modifying Agent (BMA): A Randomized Trial of Continuing Versus De-Escalating BMAs After More Than 2 Years for Bone Metastases From Breast or Castration-Resistant Prostate Cancer.",
+      "journal": "J Clin Oncol",
+      "pub_date": "2026 Dec 15",
+      "authors": [
+        "Ng TL",
+        "Pond GR",
+        "Sienkiewicz M",
+        "Rushton M",
+        "Hilton JF",
+        "Srikanthan A"
+      ],
+      "author_count": 26,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191931/",
+      "doi": "10.1200/JCO-26-00204",
+      "mesh_terms": [],
+      "relevance_score": 4,
+      "category": "Övrigt",
+      "why_relevant": "Randomiserad non-inferiority-studie (n=240) i J Clin Oncol som visar att bendeskalerad behandling med benmodifierande medel var 24:e vecka efter ≥2 år inte försämrar funktion eller skelettrelaterade händelser vid skelettmetastaserad bröstcancer, vilket kan påverka praxis, men artikeln hör till stödjande behandling och passar inte in i de specifika behandlingskategorierna.",
+      "deep_analysis": null,
+      "scored_at": "2026-12-21",
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
+    {
+      "pmid": "43191667",
+      "title": "The NF-κB-CXCL1 Axis Recruits Neutrophils to Promote Liver Metastasis and Chemotherapy Resistance in Triple-Negative Breast Cancer.",
+      "journal": "Cancer Res",
+      "pub_date": "2026 Dec 15",
+      "authors": [
+        "Tang Y",
+        "Fang JH",
+        "He J",
+        "Wei Y",
+        "Hang X",
+        "Chen Z"
+      ],
+      "author_count": 9,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191667/",
+      "doi": "10.1158/0008-5472.CAN-26-1488",
+      "mesh_terms": [],
+      "relevance_score": 3,
+      "category": "Preklinisk/translationell",
+      "why_relevant": "Välgjord preklinisk studie i en L3-tidskrift som identifierar NF-κB-CXCL1-neutrofilaxeln som koppling mellan levermetastasering och kemoterapiresistens vid trippelnegativ bröstcancer, men utan klinisk implementering ännu.",
+      "deep_analysis": null,
+      "scored_at": "2026-12-21",
+      "publication_types": [
+        "Journal Article"
+      ]
+    },
     {
       "pmid": "43184802",
       "title": "Concordance between ChatGPT-5 and multidisciplinary tumor board recommendations for breast cancer treatment: a real-world retrospective study.",
@@ -32078,7 +32739,7 @@
     }
   ],
   "regulatory_status": {
-    "checked_at": "2026-12-20T11:08:36+00:00",
+    "checked_at": "2026-12-21T15:46:31+00:00",
     "sources": {
       "fda": {
         "name": "Drugs@FDA (openFDA)",
@@ -32086,7 +32747,7 @@
       },
       "ema": {
         "name": "EMA, centralt godkända läkemedel",
-        "data_date": "2026-12-20"
+        "data_date": "2026-12-21"
       }
     },
     "substances": {
@@ -33245,6 +33906,41 @@
           }
         }
       },
+      "oseltamivir": {
+        "name": "oseltamivir",
+        "fda": {
+          "application": "NDA021087",
+          "brands": [
+            "TAMIFLU"
+          ],
+          "approved": "1999-10-27",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=021087",
+          "label": {
+            "application": "NDA021087",
+            "brands": [
+              "TAMIFLU"
+            ],
+            "indication": "TAMIFLU is an influenza neuraminidase inhibitor (NAI) indicated for: Treatment of acute, uncomplicated influenza A and B in patients 2 weeks of age and older who have been symptomatic for no more than 48 hours. ( 1.1 ) Prophylaxis of influenza A and B in patients 1 year and older. ( 1.2 ) Limitations of Use : Not a substitute for annual influenza vaccination. ( 1.3 ) Consider available information on influenza drug susceptibility patterns and treatment effects when deciding whether to use. ( 1.3 ) Not recommended for patients with end-stage renal disease not undergoing dialysis. ( 1.3 ) 1.1 Treatment of Influenza TAMIFLU is indicated for the treatment of acute, uncomplicated illness due to influenza A and B infection in patients 2 weeks of age and older who have been symptomatic for no more than 48 hours. 1.2 Prophylaxis of Influenza TAMIFLU is indicated for the prophylaxis of influenza A and B in patients 1 year and older. 1.3 Limitations of Use TAMIFLU is not a substitute for early influenza vaccination on an annual basis as recommended by the Centers for Disease Control and Prevention Advisory Committee on Immunization Practices. Influenza viruses change over time. Emergence of resistance substitutions could decrease drug effectiveness. Other factors (for example, changes in viral virulence) might also diminish clinical benefit of antiviral drugs. Prescribers should consider available information on influenza drug susceptibility patterns and treatment effects when…",
+            "indication_truncated": true,
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee3c9555-60f2-4f82-a760-11983c86e97b",
+            "date": "2025-12-15"
+          },
+          "breast_absent": true
+        },
+        "ema": {
+          "products": [
+            {
+              "name": "Tamiflu",
+              "authorised": "2002-06-20",
+              "number": "EMEA/H/C/000402",
+              "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tamiflu",
+              "indication": "Treatment of influenza Tamiflu is indicated in adults and children including full term neonates who present with symptoms typical of influenza, when influenza virus is circulating in the community. Efficacy has been demonstrated when treatment is initiated within two days of first onset of symptoms.Prevention of influenza Post-exposure prevention in individuals one year of age or older following contact with a clinically diagnosed influenza case when influenza virus is circulating in the community. The appropriate use of Tamiflu for prevention of influenza should be determined on a case-by-case basis by the circumstances and the population requiring protection. In exceptional situations (e.g. in case of a mismatch between the circulating and vaccine virus strains, and a pandemic situation) seasonal prevention could be considered in individuals one year of age or older. Tamiflu is indicated for post-exposure prevention of influenza in infants less than 1 year of age during a pandemic-influenza outbreak. Tamiflu is not a substitute for influenza vaccination. The use of antivirals for the treatment and prevention of influenza should be determined on the basis of official recommendations. Decisions regarding the use of oseltamivir for treatment and prophylaxis should take into consideration what is known about the characteristics of the circulating influenza viruses, available information on influenza drug susceptibility patterns for each season and the impact of the disease in…",
+              "indication_truncated": true
+            }
+          ],
+          "breast_absent": true
+        }
+      },
       "paclitaxel": {
         "name": "paclitaxel",
         "fda": {
@@ -33860,7 +34556,7 @@
   },
   "trials": {
     "source": "ClinicalTrials.gov",
-    "checked_at": "2026-12-20T11:09:54.150846+00:00",
+    "checked_at": "2026-12-21T15:48:07.212065+00:00",
     "studies": {
       "NCT00066703": {
         "nct": "NCT00066703",
@@ -34319,51 +35015,6 @@
         ],
         "has_results": false
       },
-      "NCT03145961": {
-        "nct": "NCT03145961",
-        "title": "A Trial Using ctDNA Blood Tests to Detect Cancer Cells After Standard Treatment to Trigger Additional Treatment in Early Stage Triple Negative Breast Cancer Patients",
-        "acronym": "c-TRAK-TN",
-        "status": "UNKNOWN",
-        "start": "2017-12-21",
-        "primary_completion": "2021-09-30",
-        "sponsor": "Institute of Cancer Research, United Kingdom",
-        "study_type": "INTERVENTIONAL",
-        "phases": [
-          "PHASE2"
-        ],
-        "allocation": "RANDOMIZED",
-        "masking": "DOUBLE",
-        "enrollment": 208,
-        "enrollment_type": "ACTUAL",
-        "arms": [
-          {
-            "label": "Observation",
-            "type": "NO_INTERVENTION"
-          },
-          {
-            "label": "Pembrolizumab Treatment",
-            "type": "EXPERIMENTAL",
-            "interventions": [
-              "Drug: Pembrolizumab"
-            ]
-          }
-        ],
-        "primary_outcomes": [
-          {
-            "measure": "Positive ctDNA detection by 12 months",
-            "time_frame": "12 months"
-          },
-          {
-            "measure": "Positive ctDNA detection by 24 months",
-            "time_frame": "24 months"
-          },
-          {
-            "measure": "Absence of detectable ctDNA or disease recurrence 6 months (24 weeks) after commencing pembrolizumab",
-            "time_frame": "6 months (24 weeks) after commencing pembrolizumab"
-          }
-        ],
-        "has_results": false
-      },
       "NCT02384733": {
         "nct": "NCT02384733",
         "title": "Hypofractionated Loco-regional Adjuvant Radiation Therapy of Breast Cancer Combined With a Simultaneous Integrated Boost",
@@ -34524,6 +35175,43 @@
           {
             "measure": "Determine whether adding experimental agents to standard neoadjuvant medications increases the probability of pathologic complete response (pCR) over standard neoadjuvant chemotherapy for each biomarker signature established at trial entry.",
             "time_frame": "Post surgery based on upto 36-week treatment"
+          }
+        ],
+        "has_results": false
+      },
+      "NCT00639210": {
+        "nct": "NCT00639210",
+        "title": "BREAST CANCER AND EXERCISE",
+        "acronym": "BREX",
+        "status": "COMPLETED",
+        "start": "2005-09",
+        "primary_completion": "2007-09",
+        "sponsor": "Finnish Breast Cancer Group",
+        "study_type": "INTERVENTIONAL",
+        "phases": [
+          "PHASE3"
+        ],
+        "allocation": "RANDOMIZED",
+        "masking": "NONE",
+        "enrollment": 573,
+        "enrollment_type": "ACTUAL",
+        "arms": [
+          {
+            "label": "A",
+            "type": "OTHER",
+            "interventions": [
+              "Other: supervised training"
+            ]
+          },
+          {
+            "label": "B",
+            "type": "NO_INTERVENTION"
+          }
+        ],
+        "primary_outcomes": [
+          {
+            "measure": "The aim of the study is to investigate whether regular exercise after adjuvant treatments of breast cancer could prevent osteoporosis and improve quality of life.",
+            "time_frame": "1-10 years"
           }
         ],
         "has_results": false
@@ -35082,6 +35770,83 @@
         ],
         "has_results": true
       },
+      "NCT00130533": {
+        "nct": "NCT00130533",
+        "title": "Maintenance Treatment With Capecitabine Versus Observation in Breast Cancer Patients",
+        "status": "COMPLETED",
+        "start": "2006-01",
+        "primary_completion": "2017-02-17",
+        "sponsor": "Spanish Breast Cancer Research Group",
+        "study_type": "INTERVENTIONAL",
+        "phases": [
+          "PHASE3"
+        ],
+        "allocation": "RANDOMIZED",
+        "masking": "NONE",
+        "enrollment": 876,
+        "enrollment_type": "ACTUAL",
+        "arms": [
+          {
+            "label": "Xeloda (capecitabine)",
+            "type": "EXPERIMENTAL",
+            "interventions": [
+              "Drug: Capecitabine"
+            ]
+          },
+          {
+            "label": "Observation",
+            "type": "NO_INTERVENTION"
+          }
+        ],
+        "primary_outcomes": [
+          {
+            "measure": "Disease Free Survival (DFS) Events",
+            "time_frame": "5 years"
+          }
+        ],
+        "has_results": true
+      },
+      "NCT00212121": {
+        "nct": "NCT00212121",
+        "title": "Radiation Dose Intensity Study in Breast Cancer in Young Women",
+        "status": "UNKNOWN",
+        "start": "2004-07",
+        "primary_completion": "2025-12",
+        "sponsor": "The Netherlands Cancer Institute",
+        "study_type": "INTERVENTIONAL",
+        "phases": [
+          "PHASE3"
+        ],
+        "allocation": "RANDOMIZED",
+        "masking": "NONE",
+        "enrollment": 2400,
+        "enrollment_type": "ESTIMATED",
+        "arms": [
+          {
+            "label": "1",
+            "type": "ACTIVE_COMPARATOR",
+            "interventions": [
+              "Radiation: high dose boost",
+              "Procedure: boost"
+            ]
+          },
+          {
+            "label": "2",
+            "type": "EXPERIMENTAL",
+            "interventions": [
+              "Radiation: high dose boost",
+              "Procedure: boost"
+            ]
+          }
+        ],
+        "primary_outcomes": [
+          {
+            "measure": "Local control at 10 yr",
+            "time_frame": "at every follow up visit (< 2 months after last radiation treatment and thereafter yearly"
+          }
+        ],
+        "has_results": false
+      },
       "NCT02927249": {
         "nct": "NCT02927249",
         "title": "Aspirin in Preventing Recurrence of Cancer in Patients With HER2 Negative Stage II-III Breast Cancer After Chemotherapy, Surgery, and/or Radiation Therapy",
@@ -35153,72 +35918,6 @@
           {
             "measure": "ipsilateral breast tumor reurrence",
             "time_frame": "5 years"
-          }
-        ],
-        "has_results": false
-      },
-      "NCT03161353": {
-        "nct": "NCT03161353",
-        "title": "Chemotherapy-free Trastuzumab and Pertuzumab in HER2-positive Breast Cancer: FDG-PET Response-adapted Strategy.",
-        "acronym": "PHERGain",
-        "status": "ACTIVE_NOT_RECRUITING",
-        "start": "2017-06-26",
-        "primary_completion": "2023-11-01",
-        "sponsor": "MedSIR",
-        "study_type": "INTERVENTIONAL",
-        "phases": [
-          "PHASE2"
-        ],
-        "allocation": "RANDOMIZED",
-        "masking": "NONE",
-        "enrollment": 377,
-        "enrollment_type": "ACTUAL",
-        "arms": [
-          {
-            "label": "Cohort A",
-            "type": "EXPERIMENTAL",
-            "interventions": [
-              "Drug: Perjeta",
-              "Drug: Herceptin",
-              "Drug: Docetaxel",
-              "Drug: Carboplatin",
-              "Drug: Letrozole",
-              "Drug: Tamoxifen"
-            ]
-          },
-          {
-            "label": "Cohort B",
-            "type": "EXPERIMENTAL",
-            "interventions": [
-              "Drug: Perjeta",
-              "Drug: Herceptin",
-              "Drug: Docetaxel",
-              "Drug: Carboplatin",
-              "Drug: Letrozole",
-              "Drug: Tamoxifen"
-            ]
-          },
-          {
-            "label": "Cohort C",
-            "type": "EXPERIMENTAL",
-            "interventions": [
-              "Drug: Perjeta",
-              "Drug: Herceptin",
-              "Drug: Docetaxel",
-              "Drug: Carboplatin",
-              "Drug: Letrozole",
-              "Drug: Tamoxifen"
-            ]
-          }
-        ],
-        "primary_outcomes": [
-          {
-            "measure": "Evaluate the rate of pCR",
-            "time_frame": "After Cycle 6 or 8 (each cycle 21 days- After 4.2 or 5.6 months)"
-          },
-          {
-            "measure": "3-year iDFS rate",
-            "time_frame": "After 3 years (36 months)"
           }
         ],
         "has_results": false
@@ -35296,49 +35995,6 @@
           }
         ],
         "has_results": true
-      },
-      "NCT03077841": {
-        "nct": "NCT03077841",
-        "title": "Hypofractionated Partial Breast Irradiation in Treating Patients With Early Stage Breast Cancer",
-        "status": "SUSPENDED",
-        "start": "2017-03-06",
-        "primary_completion": "2027-11-08",
-        "sponsor": "M.D. Anderson Cancer Center",
-        "study_type": "INTERVENTIONAL",
-        "phases": [
-          "PHASE2",
-          "PHASE3"
-        ],
-        "allocation": "RANDOMIZED",
-        "masking": "NONE",
-        "enrollment": 928,
-        "enrollment_type": "ESTIMATED",
-        "arms": [
-          {
-            "label": "Arm I (hypofractionated partial breast irradiation)",
-            "type": "EXPERIMENTAL",
-            "interventions": [
-              "Other: Laboratory Biomarker Analysis",
-              "Radiation: Partial Breast Irradiation",
-              "Other: Questionnaire Administration"
-            ]
-          },
-          {
-            "label": "Arm II (hypofractionated partial breast irradiation)",
-            "type": "ACTIVE_COMPARATOR",
-            "interventions": [
-              "Other: Laboratory Biomarker Analysis",
-              "Radiation: Partial Breast Irradiation"
-            ]
-          }
-        ],
-        "primary_outcomes": [
-          {
-            "measure": "Risk of grade 2 or higher toxicity",
-            "time_frame": "At 6 months post radiation"
-          }
-        ],
-        "has_results": false
       },
       "NCT00785291": {
         "nct": "NCT00785291",
@@ -35521,47 +36177,6 @@
         "enrollment": 1100,
         "enrollment_type": "ESTIMATED",
         "has_results": false
-      },
-      "NCT03155997": {
-        "nct": "NCT03155997",
-        "title": "Endocrine Therapy With or Without Abemaciclib (LY2835219) Following Surgery in Participants With Breast Cancer",
-        "acronym": "monarchE",
-        "status": "ACTIVE_NOT_RECRUITING",
-        "start": "2017-07-12",
-        "primary_completion": "2020-03-16",
-        "sponsor": "Eli Lilly and Company",
-        "study_type": "INTERVENTIONAL",
-        "phases": [
-          "PHASE3"
-        ],
-        "allocation": "RANDOMIZED",
-        "masking": "NONE",
-        "enrollment": 5637,
-        "enrollment_type": "ACTUAL",
-        "arms": [
-          {
-            "label": "150 mg Abemaciclib + Endocrine Therapy",
-            "type": "EXPERIMENTAL",
-            "interventions": [
-              "Drug: Abemaciclib",
-              "Drug: Standard Adjuvant Endocrine Therapy"
-            ]
-          },
-          {
-            "label": "Endocrine Therapy",
-            "type": "OTHER",
-            "interventions": [
-              "Drug: Standard Adjuvant Endocrine Therapy"
-            ]
-          }
-        ],
-        "primary_outcomes": [
-          {
-            "measure": "Invasive Disease Free Survival (IDFS)",
-            "time_frame": "Baseline to Recurrence or Death from Any Cause (Up to 32 Months)"
-          }
-        ],
-        "has_results": true
       },
       "NCT00793962": {
         "nct": "NCT00793962",
@@ -35945,6 +36560,96 @@
           }
         ],
         "has_results": true
+      },
+      "NCT02735707": {
+        "nct": "NCT02735707",
+        "title": "Randomized, Embedded, Multifactorial Adaptive Platform Trial for Community- Acquired Pneumonia",
+        "acronym": "REMAP-CAP",
+        "status": "RECRUITING",
+        "start": "2016-04-11",
+        "primary_completion": "2028-06",
+        "sponsor": "UMC Utrecht",
+        "study_type": "INTERVENTIONAL",
+        "phases": [
+          "PHASE3"
+        ],
+        "allocation": "RANDOMIZED",
+        "masking": "NONE",
+        "enrollment": 20000,
+        "enrollment_type": "ESTIMATED",
+        "arms": [
+          {
+            "label": "Antibiotic Domain",
+            "type": "OTHER",
+            "interventions": [
+              "Drug: Ceftriaxone + Macrolide",
+              "Drug: Moxifloxacin or Levofloxacin",
+              "Drug: Piperacillin-tazobactam + Macrolide",
+              "Drug: Ceftaroline + Macrolide",
+              "Drug: Amoxicillin-clavulanate + Macrolide"
+            ]
+          },
+          {
+            "label": "Macrolide Duration Domain",
+            "type": "OTHER",
+            "interventions": [
+              "Drug: Standard course macrolide",
+              "Drug: Extended course macrolide"
+            ]
+          },
+          {
+            "label": "Corticosteroid Domain",
+            "type": "OTHER",
+            "interventions": [
+              "Other: No systemic corticosteroid",
+              "Drug: Fixed-duration Hydrocortisone",
+              "Drug: Shock-dependent hydrocortisone",
+              "Drug: Fixed-duration higher dose Hydrocortisone",
+              "Drug: Fixed-duration dexamethasone"
+            ]
+          },
+          {
+            "label": "Influenza Antiviral Domain",
+            "type": "OTHER",
+            "interventions": [
+              "Other: No antiviral agent for influenza",
+              "Drug: Five-days oseltamivir",
+              "Drug: Ten-days oseltamivir",
+              "Drug: Baloxavir Marboxil",
+              "Drug: Five-days oseltamivir + baloxavir marboxil",
+              "Drug: Ten-days oseltamivir + baloxavir marboxil"
+            ]
+          },
+          {
+            "label": "COVID-19 Antiviral Domain",
+            "type": "OTHER",
+            "interventions": [
+              "Other: No antiviral agent for COVID-19",
+              "Drug: Lopinavir / Ritonavir",
+              "Drug: Hydroxychloroquine",
+              "Drug: Hydroxychloroquine + lopinavir/ritonavir",
+              "Drug: Ivermectin"
+            ]
+          },
+          {
+            "label": "COVID-19 Immune Modulation Domain",
+            "type": "OTHER",
+            "interventions": [
+              "Other: No immune modulation for COVID-19",
+              "Drug: Interferon beta-1a",
+              "Drug: Anakinra",
+              "Drug: Tocilizumab",
+              "Drug: Sarilumab"
+            ]
+          }
+        ],
+        "primary_outcomes": [
+          {
+            "measure": "Survival and Recovery Trajectory up to day 90",
+            "time_frame": "Day 90"
+          }
+        ],
+        "has_results": false
       },
       "NCT02273973": {
         "nct": "NCT02273973",
@@ -36539,53 +37244,6 @@
         ],
         "has_results": false
       },
-      "NCT05306340": {
-        "nct": "NCT05306340",
-        "title": "A Study Evaluating the Efficacy and Safety of Giredestrant Plus Everolimus Compared With the Physician's Choice of Endocrine Therapy Plus Everolimus in Participants With Estrogen Receptor-Positive, HER2-Negative, Locally Advanced or Metastatic Breast Cancer (evERA Breast Cancer)",
-        "status": "ACTIVE_NOT_RECRUITING",
-        "start": "2022-08-03",
-        "primary_completion": "2025-07-16",
-        "sponsor": "Genentech, Inc.",
-        "study_type": "INTERVENTIONAL",
-        "phases": [
-          "PHASE3"
-        ],
-        "allocation": "RANDOMIZED",
-        "masking": "NONE",
-        "enrollment": 373,
-        "enrollment_type": "ACTUAL",
-        "arms": [
-          {
-            "label": "Giredestrant plus Everolimus",
-            "type": "EXPERIMENTAL",
-            "interventions": [
-              "Drug: Giredestrant",
-              "Drug: Everolimus",
-              "Drug: LHRH Agonist",
-              "Drug: Dexamethasone Mouth Rinse"
-            ]
-          },
-          {
-            "label": "Physician's Choice of Endocrine Therapy plus Everolimus",
-            "type": "ACTIVE_COMPARATOR",
-            "interventions": [
-              "Drug: Exemestane",
-              "Drug: Fulvestrant",
-              "Drug: Tamoxifen",
-              "Drug: Everolimus",
-              "Drug: LHRH Agonist",
-              "Drug: Dexamethasone Mouth Rinse"
-            ]
-          }
-        ],
-        "primary_outcomes": [
-          {
-            "measure": "Progression-Free Survival, as Determined by the Investigator According to RECIST v1.1, in the ESR1m Subpopulation and ITT Population",
-            "time_frame": "From randomization until the first occurrence of disease progression or death from any cause, whichever occurs first (up to 42 months)"
-          }
-        ],
-        "has_results": false
-      },
       "NCT03878823": {
         "nct": "NCT03878823",
         "title": "Safety and Pharmacokinetics of ODM-209",
@@ -36627,44 +37285,47 @@
         ],
         "has_results": false
       },
-      "NCT05322460": {
-        "nct": "NCT05322460",
-        "title": "Web-based Intervention for Long-term Breast Cancer Survivors",
-        "acronym": "CUMACA-M",
-        "status": "RECRUITING",
-        "start": "2023-12-15",
-        "primary_completion": "2025-09-30",
-        "sponsor": "Cristina García-Vivar",
+      "NCT03145961": {
+        "nct": "NCT03145961",
+        "title": "A Trial Using ctDNA Blood Tests to Detect Cancer Cells After Standard Treatment to Trigger Additional Treatment in Early Stage Triple Negative Breast Cancer Patients",
+        "acronym": "c-TRAK-TN",
+        "status": "UNKNOWN",
+        "start": "2017-12-21",
+        "primary_completion": "2021-09-30",
+        "sponsor": "Institute of Cancer Research, United Kingdom",
         "study_type": "INTERVENTIONAL",
+        "phases": [
+          "PHASE2"
+        ],
         "allocation": "RANDOMIZED",
-        "masking": "NONE",
-        "enrollment": 182,
-        "enrollment_type": "ESTIMATED",
+        "masking": "DOUBLE",
+        "enrollment": 208,
+        "enrollment_type": "ACTUAL",
         "arms": [
           {
-            "label": "Intervention group",
-            "type": "EXPERIMENTAL",
-            "interventions": [
-              "Other: CUMACA-M Program"
-            ]
+            "label": "Observation",
+            "type": "NO_INTERVENTION"
           },
           {
-            "label": "Control group",
-            "type": "NO_INTERVENTION"
+            "label": "Pembrolizumab Treatment",
+            "type": "EXPERIMENTAL",
+            "interventions": [
+              "Drug: Pembrolizumab"
+            ]
           }
         ],
         "primary_outcomes": [
           {
-            "measure": "Quality of life Cancer Survivor (QOL-CS)",
-            "time_frame": "Changes from baseline, 3-months, 6 months, and 9 month"
+            "measure": "Positive ctDNA detection by 12 months",
+            "time_frame": "12 months"
           },
           {
-            "measure": "Self-Efficacy for Managing Chronic Disease",
-            "time_frame": "Changes from baseline, 3-months, 6 months, and 9 month"
+            "measure": "Positive ctDNA detection by 24 months",
+            "time_frame": "24 months"
           },
           {
-            "measure": "Sociodemographic data of LS-BC",
-            "time_frame": "Baseline"
+            "measure": "Absence of detectable ctDNA or disease recurrence 6 months (24 weeks) after commencing pembrolizumab",
+            "time_frame": "6 months (24 weeks) after commencing pembrolizumab"
           }
         ],
         "has_results": false
@@ -36843,49 +37504,6 @@
           {
             "measure": "Evaluate pulse rate that is out of normal range and changes in pulse rate as compared to baseline",
             "time_frame": "From baseline until end of study treatment or study completion (approximately 2 years)"
-          }
-        ],
-        "has_results": false
-      },
-      "NCT05296746": {
-        "nct": "NCT05296746",
-        "title": "Neoadjuvant and Adjuvant Ribociclib and ET for Clinically High-risk ER+ and HER2- Breast Cancer",
-        "acronym": "RIBOLARIS",
-        "status": "ACTIVE_NOT_RECRUITING",
-        "start": "2022-05-03",
-        "primary_completion": "2029-10-01",
-        "sponsor": "SOLTI Breast Cancer Research Group",
-        "study_type": "INTERVENTIONAL",
-        "phases": [
-          "PHASE2"
-        ],
-        "allocation": "NON_RANDOMIZED",
-        "masking": "NONE",
-        "enrollment": 1100,
-        "enrollment_type": "ESTIMATED",
-        "arms": [
-          {
-            "label": "Responder (ROR-low)",
-            "type": "EXPERIMENTAL",
-            "interventions": [
-              "Drug: Ribociclib (neoadjuvant)",
-              "Drug: Ribociclib (adjuvant)"
-            ]
-          },
-          {
-            "label": "Non-responder (ROR-medium/high)",
-            "type": "OTHER",
-            "interventions": [
-              "Drug: Ribociclib (neoadjuvant)",
-              "Drug: Chemotherapy (adjuvant)",
-              "Drug: Ribociclib (adjuvant)"
-            ]
-          }
-        ],
-        "primary_outcomes": [
-          {
-            "measure": "Distant metastasis-free survival (DMFS) in the ROR-low cohort (responder cohort)",
-            "time_frame": "Until recurrence (if it happens) for a maximum of 7.5 years of follow-up"
           }
         ],
         "has_results": false
@@ -37186,6 +37804,46 @@
         ],
         "has_results": false
       },
+      "NCT04405505": {
+        "nct": "NCT04405505",
+        "title": "A Study of TQB2450 Injection Combined With Anlotinib Hydrochloride Capsule Versus Paclitaxel for Injection (Albumin Bound) in Subjects With Triple Negative Breast Cancer (TNBC)",
+        "status": "UNKNOWN",
+        "start": "2020-06-01",
+        "primary_completion": "2022-07-01",
+        "sponsor": "Chia Tai Tianqing Pharmaceutical Group Co., Ltd.",
+        "study_type": "INTERVENTIONAL",
+        "phases": [
+          "PHASE3"
+        ],
+        "allocation": "RANDOMIZED",
+        "masking": "NONE",
+        "enrollment": 332,
+        "enrollment_type": "ESTIMATED",
+        "arms": [
+          {
+            "label": "TQB2450 + Anlotinib",
+            "type": "EXPERIMENTAL",
+            "interventions": [
+              "Drug: TQB2450",
+              "Drug: Anlotinib"
+            ]
+          },
+          {
+            "label": "Paclitaxel for injection (albumin bound)",
+            "type": "ACTIVE_COMPARATOR",
+            "interventions": [
+              "Drug: Paclitaxel for Injection (albumin bound)"
+            ]
+          }
+        ],
+        "primary_outcomes": [
+          {
+            "measure": "Progression free survival (PFS) evaluated by Independent Review Committee(IRC)",
+            "time_frame": "up to 96 weeks"
+          }
+        ],
+        "has_results": false
+      },
       "NCT05132582": {
         "nct": "NCT05132582",
         "title": "A Study of Tucatinib or Placebo With Trastuzumab and Pertuzumab for Metastatic HER2+ Breast Cancer",
@@ -37387,6 +38045,72 @@
         ],
         "has_results": true
       },
+      "NCT03161353": {
+        "nct": "NCT03161353",
+        "title": "Chemotherapy-free Trastuzumab and Pertuzumab in HER2-positive Breast Cancer: FDG-PET Response-adapted Strategy.",
+        "acronym": "PHERGain",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "start": "2017-06-26",
+        "primary_completion": "2023-11-01",
+        "sponsor": "MedSIR",
+        "study_type": "INTERVENTIONAL",
+        "phases": [
+          "PHASE2"
+        ],
+        "allocation": "RANDOMIZED",
+        "masking": "NONE",
+        "enrollment": 377,
+        "enrollment_type": "ACTUAL",
+        "arms": [
+          {
+            "label": "Cohort A",
+            "type": "EXPERIMENTAL",
+            "interventions": [
+              "Drug: Perjeta",
+              "Drug: Herceptin",
+              "Drug: Docetaxel",
+              "Drug: Carboplatin",
+              "Drug: Letrozole",
+              "Drug: Tamoxifen"
+            ]
+          },
+          {
+            "label": "Cohort B",
+            "type": "EXPERIMENTAL",
+            "interventions": [
+              "Drug: Perjeta",
+              "Drug: Herceptin",
+              "Drug: Docetaxel",
+              "Drug: Carboplatin",
+              "Drug: Letrozole",
+              "Drug: Tamoxifen"
+            ]
+          },
+          {
+            "label": "Cohort C",
+            "type": "EXPERIMENTAL",
+            "interventions": [
+              "Drug: Perjeta",
+              "Drug: Herceptin",
+              "Drug: Docetaxel",
+              "Drug: Carboplatin",
+              "Drug: Letrozole",
+              "Drug: Tamoxifen"
+            ]
+          }
+        ],
+        "primary_outcomes": [
+          {
+            "measure": "Evaluate the rate of pCR",
+            "time_frame": "After Cycle 6 or 8 (each cycle 21 days- After 4.2 or 5.6 months)"
+          },
+          {
+            "measure": "3-year iDFS rate",
+            "time_frame": "After 3 years (36 months)"
+          }
+        ],
+        "has_results": false
+      },
       "NCT03892967": {
         "nct": "NCT03892967",
         "title": "Enhanced, EHR-facilitated Cancer Symptom Control Pragmatic Clinical Trial",
@@ -37421,6 +38145,49 @@
           }
         ],
         "has_results": true
+      },
+      "NCT03077841": {
+        "nct": "NCT03077841",
+        "title": "Hypofractionated Partial Breast Irradiation in Treating Patients With Early Stage Breast Cancer",
+        "status": "SUSPENDED",
+        "start": "2017-03-06",
+        "primary_completion": "2027-11-08",
+        "sponsor": "M.D. Anderson Cancer Center",
+        "study_type": "INTERVENTIONAL",
+        "phases": [
+          "PHASE2",
+          "PHASE3"
+        ],
+        "allocation": "RANDOMIZED",
+        "masking": "NONE",
+        "enrollment": 928,
+        "enrollment_type": "ESTIMATED",
+        "arms": [
+          {
+            "label": "Arm I (hypofractionated partial breast irradiation)",
+            "type": "EXPERIMENTAL",
+            "interventions": [
+              "Other: Laboratory Biomarker Analysis",
+              "Radiation: Partial Breast Irradiation",
+              "Other: Questionnaire Administration"
+            ]
+          },
+          {
+            "label": "Arm II (hypofractionated partial breast irradiation)",
+            "type": "ACTIVE_COMPARATOR",
+            "interventions": [
+              "Other: Laboratory Biomarker Analysis",
+              "Radiation: Partial Breast Irradiation"
+            ]
+          }
+        ],
+        "primary_outcomes": [
+          {
+            "measure": "Risk of grade 2 or higher toxicity",
+            "time_frame": "At 6 months post radiation"
+          }
+        ],
+        "has_results": false
       },
       "NCT04787029": {
         "nct": "NCT04787029",
@@ -37614,62 +38381,46 @@
         ],
         "has_results": false
       },
-      "NCT05227664": {
-        "nct": "NCT05227664",
-        "title": "A Study of AK117/AK112 in Metastatic Triple-Negative Breast Cancer",
+      "NCT03155997": {
+        "nct": "NCT03155997",
+        "title": "Endocrine Therapy With or Without Abemaciclib (LY2835219) Following Surgery in Participants With Breast Cancer",
+        "acronym": "monarchE",
         "status": "ACTIVE_NOT_RECRUITING",
-        "start": "2022-03-23",
-        "primary_completion": "2026-12-30",
-        "sponsor": "Akeso",
+        "start": "2017-07-12",
+        "primary_completion": "2020-03-16",
+        "sponsor": "Eli Lilly and Company",
         "study_type": "INTERVENTIONAL",
         "phases": [
-          "PHASE2"
+          "PHASE3"
         ],
-        "allocation": "NON_RANDOMIZED",
+        "allocation": "RANDOMIZED",
         "masking": "NONE",
-        "enrollment": 120,
-        "enrollment_type": "ESTIMATED",
+        "enrollment": 5637,
+        "enrollment_type": "ACTUAL",
         "arms": [
           {
-            "label": "cohort1(AK117 +AK112 +Nab-Paclitaxel/ Paclitaxel)",
+            "label": "150 mg Abemaciclib + Endocrine Therapy",
             "type": "EXPERIMENTAL",
             "interventions": [
-              "Drug: AK117",
-              "Drug: AK112",
-              "Drug: Nab paclitaxel",
-              "Drug: paclitaxel"
+              "Drug: Abemaciclib",
+              "Drug: Standard Adjuvant Endocrine Therapy"
             ]
           },
           {
-            "label": "cohort2(AK117 +Nab-Paclitaxel/ Paclitaxel)",
-            "type": "EXPERIMENTAL",
+            "label": "Endocrine Therapy",
+            "type": "OTHER",
             "interventions": [
-              "Drug: AK117",
-              "Drug: Nab paclitaxel",
-              "Drug: paclitaxel"
-            ]
-          },
-          {
-            "label": "cohort3(AK112 +Nab-Paclitaxel/ Paclitaxel)",
-            "type": "EXPERIMENTAL",
-            "interventions": [
-              "Drug: AK112",
-              "Drug: Nab paclitaxel",
-              "Drug: paclitaxel"
+              "Drug: Standard Adjuvant Endocrine Therapy"
             ]
           }
         ],
         "primary_outcomes": [
           {
-            "measure": "Objective response rates (ORR)",
-            "time_frame": "Up to approximately 2 years"
-          },
-          {
-            "measure": "Number of participants with adverse events (AEs)",
-            "time_frame": "Up to approximately 2 years"
+            "measure": "Invasive Disease Free Survival (IDFS)",
+            "time_frame": "Baseline to Recurrence or Death from Any Cause (Up to 32 Months)"
           }
         ],
-        "has_results": false
+        "has_results": true
       },
       "NCT04964934": {
         "nct": "NCT04964934",
@@ -38030,90 +38781,6 @@
           {
             "measure": "RCB",
             "time_frame": "2 years"
-          }
-        ],
-        "has_results": false
-      },
-      "NCT05216432": {
-        "nct": "NCT05216432",
-        "title": "First-in-Human Study of Mutant-selective PI3Kα Inhibitor, RLY-2608, as a Single Agent in Patients With Advanced Solid Tumors and in Combination With Endocrine Therapy +/- a CDK4/6 or CDK4 Inhibitor in Patients With Advanced Solid Tumors or Advanced Breast Cancer",
-        "status": "RECRUITING",
-        "start": "2021-12-08",
-        "primary_completion": "2027-04-30",
-        "sponsor": "Relay Therapeutics, Inc.",
-        "study_type": "INTERVENTIONAL",
-        "phases": [
-          "PHASE1"
-        ],
-        "allocation": "NON_RANDOMIZED",
-        "masking": "NONE",
-        "enrollment": 930,
-        "enrollment_type": "ESTIMATED",
-        "arms": [
-          {
-            "label": "RLY-2608 for patients with unresectable or metastatic solid tumors",
-            "type": "EXPERIMENTAL",
-            "interventions": [
-              "Drug: RLY-2608"
-            ]
-          },
-          {
-            "label": "RLY-2608 + fulvestrant combination for HR+ HER2- locally advanced or metastatic breast cancer",
-            "type": "EXPERIMENTAL",
-            "interventions": [
-              "Drug: RLY-2608",
-              "Drug: Fulvestrant"
-            ]
-          },
-          {
-            "label": "RLY-2608+fulvestrant+palbo125mg for HR+HER2- locally advanced metastatic breast cancer",
-            "type": "EXPERIMENTAL",
-            "interventions": [
-              "Drug: RLY-2608",
-              "Drug: Fulvestrant",
-              "Drug: Palbociclib 125mg"
-            ]
-          },
-          {
-            "label": "RLY-2608+fulvestrant+ribo400mg for HR+HER2- locally advanced metastatic breast cancer",
-            "type": "EXPERIMENTAL",
-            "interventions": [
-              "Drug: RLY-2608",
-              "Drug: Fulvestrant",
-              "Drug: Ribociclib 400mg"
-            ]
-          },
-          {
-            "label": "RLY-2608+fulvestrant+ribo600mg for HR+HER2- locally advanced metastatic breast cancer",
-            "type": "EXPERIMENTAL",
-            "interventions": [
-              "Drug: RLY-2608",
-              "Drug: Fulvestrant",
-              "Drug: Ribociclib 600mg"
-            ]
-          },
-          {
-            "label": "RLY-2608+fulvestrant+PF-07220060 100 mg for HR+ HER2- locally advanced or metastatic breast cancer",
-            "type": "EXPERIMENTAL",
-            "interventions": [
-              "Drug: RLY-2608",
-              "Drug: Fulvestrant",
-              "Drug: PF-07220060 100mg"
-            ]
-          }
-        ],
-        "primary_outcomes": [
-          {
-            "measure": "Determination of maximum tolerated dose (MTD) and/or recommended Phase 2 dose (RP2D) of RLY-2608 as a single agent",
-            "time_frame": "Cycle 1 (4-week cycle) of treatment for MTD and at the end of every cycle (4-week cycles) for RP2D until study discontinuation, approximately 24 months"
-          },
-          {
-            "measure": "Determination of maximum tolerated dose (MTD) and/or recommended Phase 2 dose (RP2D) of RLY-2608 in combination with fulvestrant",
-            "time_frame": "Cycle 1 (4-week cycle) of treatment for MTD and at the end of every cycle (4-week cycles) for RP2D until study discontinuation, approximately 24 months"
-          },
-          {
-            "measure": "Determination of maximum tolerated dose (MTD) and/or recommended Phase 2 dose (RP2D) of RLY-2608 in combination with fulvestrant and a CDK 4/6 inhibitor (palbociclib, ribociclib), and in combination with CDK4 inhibitor (PF-07220060) and fulvestrant",
-            "time_frame": "Cycle 1 (4-week cycle) of treatment for MTD and at the end of every cycle (4-week cycles) for RP2D until study discontinuation, approximately 24 months"
           }
         ],
         "has_results": false
@@ -38541,6 +39208,95 @@
         ],
         "has_results": false
       },
+      "NCT05306340": {
+        "nct": "NCT05306340",
+        "title": "A Study Evaluating the Efficacy and Safety of Giredestrant Plus Everolimus Compared With the Physician's Choice of Endocrine Therapy Plus Everolimus in Participants With Estrogen Receptor-Positive, HER2-Negative, Locally Advanced or Metastatic Breast Cancer (evERA Breast Cancer)",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "start": "2022-08-03",
+        "primary_completion": "2025-07-16",
+        "sponsor": "Genentech, Inc.",
+        "study_type": "INTERVENTIONAL",
+        "phases": [
+          "PHASE3"
+        ],
+        "allocation": "RANDOMIZED",
+        "masking": "NONE",
+        "enrollment": 373,
+        "enrollment_type": "ACTUAL",
+        "arms": [
+          {
+            "label": "Giredestrant plus Everolimus",
+            "type": "EXPERIMENTAL",
+            "interventions": [
+              "Drug: Giredestrant",
+              "Drug: Everolimus",
+              "Drug: LHRH Agonist",
+              "Drug: Dexamethasone Mouth Rinse"
+            ]
+          },
+          {
+            "label": "Physician's Choice of Endocrine Therapy plus Everolimus",
+            "type": "ACTIVE_COMPARATOR",
+            "interventions": [
+              "Drug: Exemestane",
+              "Drug: Fulvestrant",
+              "Drug: Tamoxifen",
+              "Drug: Everolimus",
+              "Drug: LHRH Agonist",
+              "Drug: Dexamethasone Mouth Rinse"
+            ]
+          }
+        ],
+        "primary_outcomes": [
+          {
+            "measure": "Progression-Free Survival, as Determined by the Investigator According to RECIST v1.1, in the ESR1m Subpopulation and ITT Population",
+            "time_frame": "From randomization until the first occurrence of disease progression or death from any cause, whichever occurs first (up to 42 months)"
+          }
+        ],
+        "has_results": false
+      },
+      "NCT05322460": {
+        "nct": "NCT05322460",
+        "title": "Web-based Intervention for Long-term Breast Cancer Survivors",
+        "acronym": "CUMACA-M",
+        "status": "RECRUITING",
+        "start": "2023-12-15",
+        "primary_completion": "2025-09-30",
+        "sponsor": "Cristina García-Vivar",
+        "study_type": "INTERVENTIONAL",
+        "allocation": "RANDOMIZED",
+        "masking": "NONE",
+        "enrollment": 182,
+        "enrollment_type": "ESTIMATED",
+        "arms": [
+          {
+            "label": "Intervention group",
+            "type": "EXPERIMENTAL",
+            "interventions": [
+              "Other: CUMACA-M Program"
+            ]
+          },
+          {
+            "label": "Control group",
+            "type": "NO_INTERVENTION"
+          }
+        ],
+        "primary_outcomes": [
+          {
+            "measure": "Quality of life Cancer Survivor (QOL-CS)",
+            "time_frame": "Changes from baseline, 3-months, 6 months, and 9 month"
+          },
+          {
+            "measure": "Self-Efficacy for Managing Chronic Disease",
+            "time_frame": "Changes from baseline, 3-months, 6 months, and 9 month"
+          },
+          {
+            "measure": "Sociodemographic data of LS-BC",
+            "time_frame": "Baseline"
+          }
+        ],
+        "has_results": false
+      },
       "NCT06439693": {
         "nct": "NCT06439693",
         "title": "The SAPPHO Study: Sequential Therapy With Curative Intent in de Novo HER2+ Metastatic Breast Cancer",
@@ -38712,6 +39468,49 @@
           {
             "measure": "pathological complete response",
             "time_frame": "up to 24 weeks"
+          }
+        ],
+        "has_results": false
+      },
+      "NCT05296746": {
+        "nct": "NCT05296746",
+        "title": "Neoadjuvant and Adjuvant Ribociclib and ET for Clinically High-risk ER+ and HER2- Breast Cancer",
+        "acronym": "RIBOLARIS",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "start": "2022-05-03",
+        "primary_completion": "2029-10-01",
+        "sponsor": "SOLTI Breast Cancer Research Group",
+        "study_type": "INTERVENTIONAL",
+        "phases": [
+          "PHASE2"
+        ],
+        "allocation": "NON_RANDOMIZED",
+        "masking": "NONE",
+        "enrollment": 1100,
+        "enrollment_type": "ESTIMATED",
+        "arms": [
+          {
+            "label": "Responder (ROR-low)",
+            "type": "EXPERIMENTAL",
+            "interventions": [
+              "Drug: Ribociclib (neoadjuvant)",
+              "Drug: Ribociclib (adjuvant)"
+            ]
+          },
+          {
+            "label": "Non-responder (ROR-medium/high)",
+            "type": "OTHER",
+            "interventions": [
+              "Drug: Ribociclib (neoadjuvant)",
+              "Drug: Chemotherapy (adjuvant)",
+              "Drug: Ribociclib (adjuvant)"
+            ]
+          }
+        ],
+        "primary_outcomes": [
+          {
+            "measure": "Distant metastasis-free survival (DMFS) in the ROR-low cohort (responder cohort)",
+            "time_frame": "Until recurrence (if it happens) for a maximum of 7.5 years of follow-up"
           }
         ],
         "has_results": false
@@ -39101,6 +39900,63 @@
         ],
         "has_results": false
       },
+      "NCT05227664": {
+        "nct": "NCT05227664",
+        "title": "A Study of AK117/AK112 in Metastatic Triple-Negative Breast Cancer",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "start": "2022-03-23",
+        "primary_completion": "2026-12-30",
+        "sponsor": "Akeso",
+        "study_type": "INTERVENTIONAL",
+        "phases": [
+          "PHASE2"
+        ],
+        "allocation": "NON_RANDOMIZED",
+        "masking": "NONE",
+        "enrollment": 120,
+        "enrollment_type": "ESTIMATED",
+        "arms": [
+          {
+            "label": "cohort1(AK117 +AK112 +Nab-Paclitaxel/ Paclitaxel)",
+            "type": "EXPERIMENTAL",
+            "interventions": [
+              "Drug: AK117",
+              "Drug: AK112",
+              "Drug: Nab paclitaxel",
+              "Drug: paclitaxel"
+            ]
+          },
+          {
+            "label": "cohort2(AK117 +Nab-Paclitaxel/ Paclitaxel)",
+            "type": "EXPERIMENTAL",
+            "interventions": [
+              "Drug: AK117",
+              "Drug: Nab paclitaxel",
+              "Drug: paclitaxel"
+            ]
+          },
+          {
+            "label": "cohort3(AK112 +Nab-Paclitaxel/ Paclitaxel)",
+            "type": "EXPERIMENTAL",
+            "interventions": [
+              "Drug: AK112",
+              "Drug: Nab paclitaxel",
+              "Drug: paclitaxel"
+            ]
+          }
+        ],
+        "primary_outcomes": [
+          {
+            "measure": "Objective response rates (ORR)",
+            "time_frame": "Up to approximately 2 years"
+          },
+          {
+            "measure": "Number of participants with adverse events (AEs)",
+            "time_frame": "Up to approximately 2 years"
+          }
+        ],
+        "has_results": false
+      },
       "NCT05556200": {
         "nct": "NCT05556200",
         "title": "A Phase II Trial of Camrelizumab in Combination With Apatinib for Neoadjuvant Treatment of Early-stage TNBC With a High Proportion of TILs",
@@ -39378,11 +40234,95 @@
           }
         ],
         "has_results": false
+      },
+      "NCT05216432": {
+        "nct": "NCT05216432",
+        "title": "First-in-Human Study of Mutant-selective PI3Kα Inhibitor, RLY-2608, as a Single Agent in Patients With Advanced Solid Tumors and in Combination With Endocrine Therapy +/- a CDK4/6 or CDK4 Inhibitor in Patients With Advanced Solid Tumors or Advanced Breast Cancer",
+        "status": "RECRUITING",
+        "start": "2021-12-08",
+        "primary_completion": "2027-04-30",
+        "sponsor": "Relay Therapeutics, Inc.",
+        "study_type": "INTERVENTIONAL",
+        "phases": [
+          "PHASE1"
+        ],
+        "allocation": "NON_RANDOMIZED",
+        "masking": "NONE",
+        "enrollment": 930,
+        "enrollment_type": "ESTIMATED",
+        "arms": [
+          {
+            "label": "RLY-2608 for patients with unresectable or metastatic solid tumors",
+            "type": "EXPERIMENTAL",
+            "interventions": [
+              "Drug: RLY-2608"
+            ]
+          },
+          {
+            "label": "RLY-2608 + fulvestrant combination for HR+ HER2- locally advanced or metastatic breast cancer",
+            "type": "EXPERIMENTAL",
+            "interventions": [
+              "Drug: RLY-2608",
+              "Drug: Fulvestrant"
+            ]
+          },
+          {
+            "label": "RLY-2608+fulvestrant+palbo125mg for HR+HER2- locally advanced metastatic breast cancer",
+            "type": "EXPERIMENTAL",
+            "interventions": [
+              "Drug: RLY-2608",
+              "Drug: Fulvestrant",
+              "Drug: Palbociclib 125mg"
+            ]
+          },
+          {
+            "label": "RLY-2608+fulvestrant+ribo400mg for HR+HER2- locally advanced metastatic breast cancer",
+            "type": "EXPERIMENTAL",
+            "interventions": [
+              "Drug: RLY-2608",
+              "Drug: Fulvestrant",
+              "Drug: Ribociclib 400mg"
+            ]
+          },
+          {
+            "label": "RLY-2608+fulvestrant+ribo600mg for HR+HER2- locally advanced metastatic breast cancer",
+            "type": "EXPERIMENTAL",
+            "interventions": [
+              "Drug: RLY-2608",
+              "Drug: Fulvestrant",
+              "Drug: Ribociclib 600mg"
+            ]
+          },
+          {
+            "label": "RLY-2608+fulvestrant+PF-07220060 100 mg for HR+ HER2- locally advanced or metastatic breast cancer",
+            "type": "EXPERIMENTAL",
+            "interventions": [
+              "Drug: RLY-2608",
+              "Drug: Fulvestrant",
+              "Drug: PF-07220060 100mg"
+            ]
+          }
+        ],
+        "primary_outcomes": [
+          {
+            "measure": "Determination of maximum tolerated dose (MTD) and/or recommended Phase 2 dose (RP2D) of RLY-2608 as a single agent",
+            "time_frame": "Cycle 1 (4-week cycle) of treatment for MTD and at the end of every cycle (4-week cycles) for RP2D until study discontinuation, approximately 24 months"
+          },
+          {
+            "measure": "Determination of maximum tolerated dose (MTD) and/or recommended Phase 2 dose (RP2D) of RLY-2608 in combination with fulvestrant",
+            "time_frame": "Cycle 1 (4-week cycle) of treatment for MTD and at the end of every cycle (4-week cycles) for RP2D until study discontinuation, approximately 24 months"
+          },
+          {
+            "measure": "Determination of maximum tolerated dose (MTD) and/or recommended Phase 2 dose (RP2D) of RLY-2608 in combination with fulvestrant and a CDK 4/6 inhibitor (palbociclib, ribociclib), and in combination with CDK4 inhibitor (PF-07220060) and fulvestrant",
+            "time_frame": "Cycle 1 (4-week cycle) of treatment for MTD and at the end of every cycle (4-week cycles) for RP2D until study discontinuation, approximately 24 months"
+          }
+        ],
+        "has_results": false
       }
     }
   },
   "swedish_hta": {
-    "checked_at": "2026-12-15T17:26:14+00:00",
+    "checked_at": "2026-12-21T15:43:29+00:00",
     "baseline": "2026-12-01",
     "tlv": []
   }
