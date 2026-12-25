@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T12:49:47.763685+00:00",
+  "updated": "2026-12-25T12:39:03.945008+00:00",
   "article_count": 914,
   "journals_tracked": [
     "N Engl J Med",
@@ -522,17 +522,18 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43194137/",
       "doi": "10.1186/s13058-026-02369-7",
       "mesh_terms": [
-        "Humans",
-        "Triple Negative Breast Neoplasms*",
+        "Adult",
         "Female",
+        "Humans",
+        "Middle Aged",
         "Antigens, Neoplasm*",
-        "Prognosis",
         "Biomarkers, Tumor*",
         "Cell Adhesion Molecules*",
-        "Middle Aged",
+        "Immunohistochemistry",
         "Neoplasm Staging",
-        "Adult",
-        "Immunohistochemistry"
+        "Prognosis",
+        "Triple Negative Breast Neoplasms*",
+        "Clinical Trials, Phase III as Topic*"
       ],
       "relevance_score": 3,
       "category": "Preklinisk/translationell",
@@ -540,8 +541,7 @@
       "deep_analysis": null,
       "scored_at": "2026-12-21",
       "publication_types": [
-        "Journal Article",
-        "Clinical Trial, Phase III"
+        "Journal Article"
       ],
       "trial_ids": [
         "NCT00130533"
@@ -7912,7 +7912,22 @@
       "author_count": 6,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42963954/",
       "doi": "10.1002/ijc.70769",
-      "mesh_terms": [],
+      "mesh_terms": [
+        "Humans",
+        "Male",
+        "Seychelles",
+        "Incidence",
+        "Female",
+        "Neoplasms*",
+        "Neoplasm Staging",
+        "Middle Aged",
+        "Registries",
+        "Aged",
+        "Adult",
+        "Young Adult",
+        "Adolescent",
+        "Aged, 80 and over"
+      ],
       "relevance_score": 1,
       "category": "Övrigt",
       "why_relevant": "Epidemiologisk studie från Seychellerna där bröstcancer nämns som en del av en bred cancerregisteranalys, utan klinisk fördjupning relevant för bröstcancervård eller forskning.",
@@ -11022,7 +11037,23 @@
       "author_count": 15,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42853669/",
       "doi": "10.1002/ijc.70770",
-      "mesh_terms": [],
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Male",
+        "Cancer Survivors*",
+        "Aged",
+        "Middle Aged",
+        "Retrospective Studies",
+        "Health Status Disparities*",
+        "Neoplasms*",
+        "Denmark",
+        "Adult",
+        "Registries",
+        "Socioeconomic Disparities in Health",
+        "Social Determinants of Health",
+        "Proportional Hazards Models"
+      ],
       "relevance_score": 2,
       "category": "Övrigt",
       "why_relevant": "Stor registerstudie om sociala determinanter och multimorbiditet hos canceröverlevare, men fokuserar brett på epidemiologi och survivorship snarare än specifikt på bröstcancerbehandling eller -biologi.",
@@ -12361,7 +12392,16 @@
       "author_count": 18,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42810338/",
       "doi": "10.1016/j.cell.2026.09.009",
-      "mesh_terms": [],
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Neoplasms*",
+        "Cohort Studies",
+        "Gastrointestinal Microbiome*",
+        "Bile Acids and Salts",
+        "Feces",
+        "Fluorouracil"
+      ],
       "relevance_score": 2,
       "category": "Preklinisk/translationell",
       "why_relevant": "Trots publicering i Cell är bröstcancerfynden (lägre gallsyror och C. scindens vid tidig bröstcancer) begränsade och preliminära i en mixad cancerkohort, vilket gör artikeln marginellt relevant för bröstcancerklinikern.",
@@ -13081,7 +13121,21 @@
       "author_count": 20,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42781949/",
       "doi": "10.1002/ijc.70746",
-      "mesh_terms": [],
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Neoplasm Recurrence, Local*",
+        "Biomarkers, Tumor*",
+        "Breast Neoplasms*",
+        "Carcinoma, Intraductal, Noninfiltrating*",
+        "Prognosis",
+        "Middle Aged",
+        "Zinc Finger E-box-Binding Homeobox 1",
+        "Gene Expression Regulation, Neoplastic",
+        "Aged",
+        "Gene Expression Profiling",
+        "Adult"
+      ],
       "relevance_score": 3,
       "category": "Övrigt",
       "why_relevant": "Studien identifierar potentiella genexpressionsbiomarkörer för recidiv vid DCIS men resultaten är begränsade av bristande extern validering, vilket gör fynden intressanta men ännu inte kliniskt tillämpbara.",
@@ -21954,7 +22008,11 @@
         "Journal Article",
         "Research Support, Non-U.S. Gov't",
         "Research Support, N.I.H., Extramural"
-      ]
+      ],
+      "trial_ids": [
+        "NCT01173341"
+      ],
+      "trial_source": "europepmc"
     },
     {
       "pmid": "42481711",
@@ -32790,15 +32848,15 @@
     }
   ],
   "regulatory_status": {
-    "checked_at": "2026-12-24T12:47:45+00:00",
+    "checked_at": "2026-12-25T12:36:48+00:00",
     "sources": {
       "fda": {
         "name": "Drugs@FDA (openFDA)",
-        "data_date": "2026-12-24"
+        "data_date": "2026-12-25"
       },
       "ema": {
         "name": "EMA, centralt godkända läkemedel",
-        "data_date": "2026-12-24"
+        "data_date": "2026-12-25"
       }
     },
     "substances": {
@@ -34607,7 +34665,7 @@
   },
   "trials": {
     "source": "ClinicalTrials.gov",
-    "checked_at": "2026-12-24T12:49:47.759900+00:00",
+    "checked_at": "2026-12-25T12:39:03.940690+00:00",
     "studies": {
       "NCT02283983": {
         "nct": "NCT02283983",
@@ -35219,59 +35277,6 @@
           {
             "measure": "Progression-Free Survival (PFS) Determined by an Independent Review Facility",
             "time_frame": "Tumor assessments every 9 weeks from randomization to IRF-determined PD or death from any cause, whichever occurred first, up to the primary completion date (up to 3 years, 3 months)"
-          }
-        ],
-        "has_results": true
-      },
-      "NCT03036488": {
-        "nct": "NCT03036488",
-        "title": "Study of Pembrolizumab (MK-3475) Plus Chemotherapy vs Placebo Plus Chemotherapy as Neoadjuvant Therapy and Pembrolizumab vs Placebo as Adjuvant Therapy in Participants With Triple Negative Breast Cancer (TNBC) (MK-3475-522/KEYNOTE-522)",
-        "status": "COMPLETED",
-        "start": "2017-03-07",
-        "primary_completion": "2025-10-14",
-        "sponsor": "Merck Sharp & Dohme LLC",
-        "study_type": "INTERVENTIONAL",
-        "phases": [
-          "PHASE3"
-        ],
-        "allocation": "RANDOMIZED",
-        "masking": "QUADRUPLE",
-        "enrollment": 1174,
-        "enrollment_type": "ACTUAL",
-        "arms": [
-          {
-            "label": "Pembrolizumab + Chemotherapy",
-            "type": "EXPERIMENTAL",
-            "interventions": [
-              "Biological: Pembrolizumab",
-              "Drug: Carboplatin",
-              "Drug: Paclitaxel",
-              "Drug: Doxorubicin",
-              "Drug: Epirubicin",
-              "Drug: Cyclophosphamide"
-            ]
-          },
-          {
-            "label": "Placebo + Chemotherapy",
-            "type": "ACTIVE_COMPARATOR",
-            "interventions": [
-              "Drug: Carboplatin",
-              "Drug: Paclitaxel",
-              "Drug: Doxorubicin",
-              "Drug: Epirubicin",
-              "Drug: Cyclophosphamide",
-              "Drug: Placebo"
-            ]
-          }
-        ],
-        "primary_outcomes": [
-          {
-            "measure": "Pathological Complete Response (pCR) Rate Using the Definition of ypT0/Tis ypN0 (i.e., no Invasive Residual in Breast or Nodes; Noninvasive Breast Residuals Allowed) as Assessed at the Time of Definitive Surgery in All Participants",
-            "time_frame": "Up to approximately 27-30 weeks"
-          },
-          {
-            "measure": "Event-free Survival (EFS) in All Participants",
-            "time_frame": "Up to approximately 102 months"
           }
         ],
         "has_results": true
@@ -36181,6 +36186,50 @@
           {
             "measure": "locoregional recurrence rate",
             "time_frame": "5 Yr"
+          }
+        ],
+        "has_results": false
+      },
+      "NCT01173341": {
+        "nct": "NCT01173341",
+        "title": "Cardiotoxicity of Cancer Therapy (CCT)",
+        "status": "ENROLLING_BY_INVITATION",
+        "start": "2010-07",
+        "primary_completion": "2037-04",
+        "sponsor": "Abramson Cancer Center at Penn Medicine",
+        "study_type": "OBSERVATIONAL",
+        "enrollment": 700,
+        "enrollment_type": "ESTIMATED",
+        "arms": [
+          {
+            "label": "Subgroup 2",
+            "interventions": [
+              "Diagnostic Test: Echocardiography",
+              "Other: Blood Collection",
+              "Other: Symptoms Questionnaire"
+            ]
+          },
+          {
+            "label": "Subgroup 1",
+            "interventions": [
+              "Diagnostic Test: Echocardiography",
+              "Other: Blood Collection",
+              "Other: Symptoms Questionnaire"
+            ]
+          },
+          {
+            "label": "Subgroup 3",
+            "interventions": [
+              "Diagnostic Test: Echocardiography",
+              "Other: Blood Collection",
+              "Other: Symptoms Questionnaire"
+            ]
+          }
+        ],
+        "primary_outcomes": [
+          {
+            "measure": "Cardiac dysfunction or signs or symptoms of heart failure",
+            "time_frame": "15 years"
           }
         ],
         "has_results": false
@@ -37407,6 +37456,59 @@
         ],
         "has_results": false
       },
+      "NCT03036488": {
+        "nct": "NCT03036488",
+        "title": "Study of Pembrolizumab (MK-3475) Plus Chemotherapy vs Placebo Plus Chemotherapy as Neoadjuvant Therapy and Pembrolizumab vs Placebo as Adjuvant Therapy in Participants With Triple Negative Breast Cancer (TNBC) (MK-3475-522/KEYNOTE-522)",
+        "status": "COMPLETED",
+        "start": "2017-03-07",
+        "primary_completion": "2025-10-14",
+        "sponsor": "Merck Sharp & Dohme LLC",
+        "study_type": "INTERVENTIONAL",
+        "phases": [
+          "PHASE3"
+        ],
+        "allocation": "RANDOMIZED",
+        "masking": "QUADRUPLE",
+        "enrollment": 1174,
+        "enrollment_type": "ACTUAL",
+        "arms": [
+          {
+            "label": "Pembrolizumab + Chemotherapy",
+            "type": "EXPERIMENTAL",
+            "interventions": [
+              "Biological: Pembrolizumab",
+              "Drug: Carboplatin",
+              "Drug: Paclitaxel",
+              "Drug: Doxorubicin",
+              "Drug: Epirubicin",
+              "Drug: Cyclophosphamide"
+            ]
+          },
+          {
+            "label": "Placebo + Chemotherapy",
+            "type": "ACTIVE_COMPARATOR",
+            "interventions": [
+              "Drug: Carboplatin",
+              "Drug: Paclitaxel",
+              "Drug: Doxorubicin",
+              "Drug: Epirubicin",
+              "Drug: Cyclophosphamide",
+              "Drug: Placebo"
+            ]
+          }
+        ],
+        "primary_outcomes": [
+          {
+            "measure": "Pathological Complete Response (pCR) Rate Using the Definition of ypT0/Tis ypN0 (i.e., no Invasive Residual in Breast or Nodes; Noninvasive Breast Residuals Allowed) as Assessed at the Time of Definitive Surgery in All Participants",
+            "time_frame": "Up to approximately 27-30 weeks"
+          },
+          {
+            "measure": "Event-free Survival (EFS) in All Participants",
+            "time_frame": "Up to approximately 102 months"
+          }
+        ],
+        "has_results": true
+      },
       "NCT04964934": {
         "nct": "NCT04964934",
         "title": "Phase III Study to Assess AZD9833+ CDK4/6 Inhibitor in HR+/HER2-MBC With Detectable ESR1m Before Progression (SERENA-6)",
@@ -38402,81 +38504,6 @@
           {
             "measure": "Pathological complete response (ypT0/is ypN0) rate",
             "time_frame": "16 weeks (at the time of definitive surgery)"
-          }
-        ],
-        "has_results": false
-      },
-      "NCT05174637": {
-        "nct": "NCT05174637",
-        "title": "A Study of FDA018-ADC in Patients With Advanced Solid Tumors",
-        "status": "ACTIVE_NOT_RECRUITING",
-        "start": "2021-10-22",
-        "primary_completion": "2029-12",
-        "sponsor": "Shanghai Fudan-Zhangjiang Bio-Pharmaceutical Co., Ltd.",
-        "study_type": "INTERVENTIONAL",
-        "phases": [
-          "PHASE1"
-        ],
-        "allocation": "NON_RANDOMIZED",
-        "masking": "NONE",
-        "enrollment": 78,
-        "enrollment_type": "ESTIMATED",
-        "arms": [
-          {
-            "label": "FDA018-ADC A mg/kg",
-            "type": "EXPERIMENTAL",
-            "interventions": [
-              "Drug: FDA018-ADC"
-            ]
-          },
-          {
-            "label": "FDA018-ADC B mg/kg",
-            "type": "EXPERIMENTAL",
-            "interventions": [
-              "Drug: FDA018-ADC"
-            ]
-          },
-          {
-            "label": "FDA018-ADC C mg/kg",
-            "type": "EXPERIMENTAL",
-            "interventions": [
-              "Drug: FDA018-ADC"
-            ]
-          },
-          {
-            "label": "FDA018-ADC D mg/kg",
-            "type": "EXPERIMENTAL",
-            "interventions": [
-              "Drug: FDA018-ADC"
-            ]
-          },
-          {
-            "label": "FDA018-ADC E mg/kg",
-            "type": "EXPERIMENTAL",
-            "interventions": [
-              "Drug: FDA018-ADC"
-            ]
-          },
-          {
-            "label": "FDA018-ADC F mg/kg",
-            "type": "EXPERIMENTAL",
-            "interventions": [
-              "Drug: FDA018-ADC"
-            ]
-          }
-        ],
-        "primary_outcomes": [
-          {
-            "measure": "The dose limiting toxicity ( DLT)",
-            "time_frame": "From first dose to the end of Cycle 1, up to 35 days."
-          },
-          {
-            "measure": "The maximum tolerated dose (MTD)",
-            "time_frame": "From first dose to the end of Cycle 1, up to 35 days."
-          },
-          {
-            "measure": "Adverse Events",
-            "time_frame": "From subject randomization up to 60 months"
           }
         ],
         "has_results": false
@@ -39940,6 +39967,81 @@
           {
             "measure": "pathological complete response",
             "time_frame": "up to 24 weeks"
+          }
+        ],
+        "has_results": false
+      },
+      "NCT05174637": {
+        "nct": "NCT05174637",
+        "title": "A Study of FDA018-ADC in Patients With Advanced Solid Tumors",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "start": "2021-10-22",
+        "primary_completion": "2029-12",
+        "sponsor": "Shanghai Fudan-Zhangjiang Bio-Pharmaceutical Co., Ltd.",
+        "study_type": "INTERVENTIONAL",
+        "phases": [
+          "PHASE1"
+        ],
+        "allocation": "NON_RANDOMIZED",
+        "masking": "NONE",
+        "enrollment": 78,
+        "enrollment_type": "ESTIMATED",
+        "arms": [
+          {
+            "label": "FDA018-ADC A mg/kg",
+            "type": "EXPERIMENTAL",
+            "interventions": [
+              "Drug: FDA018-ADC"
+            ]
+          },
+          {
+            "label": "FDA018-ADC B mg/kg",
+            "type": "EXPERIMENTAL",
+            "interventions": [
+              "Drug: FDA018-ADC"
+            ]
+          },
+          {
+            "label": "FDA018-ADC C mg/kg",
+            "type": "EXPERIMENTAL",
+            "interventions": [
+              "Drug: FDA018-ADC"
+            ]
+          },
+          {
+            "label": "FDA018-ADC D mg/kg",
+            "type": "EXPERIMENTAL",
+            "interventions": [
+              "Drug: FDA018-ADC"
+            ]
+          },
+          {
+            "label": "FDA018-ADC E mg/kg",
+            "type": "EXPERIMENTAL",
+            "interventions": [
+              "Drug: FDA018-ADC"
+            ]
+          },
+          {
+            "label": "FDA018-ADC F mg/kg",
+            "type": "EXPERIMENTAL",
+            "interventions": [
+              "Drug: FDA018-ADC"
+            ]
+          }
+        ],
+        "primary_outcomes": [
+          {
+            "measure": "The dose limiting toxicity ( DLT)",
+            "time_frame": "From first dose to the end of Cycle 1, up to 35 days."
+          },
+          {
+            "measure": "The maximum tolerated dose (MTD)",
+            "time_frame": "From first dose to the end of Cycle 1, up to 35 days."
+          },
+          {
+            "measure": "Adverse Events",
+            "time_frame": "From subject randomization up to 60 months"
           }
         ],
         "has_results": false
